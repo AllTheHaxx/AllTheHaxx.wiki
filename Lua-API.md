@@ -1,4 +1,4 @@
-The ATH Lua API
+The ATH Lua API (THIS DOC IS VERY INCOMPLETE)
 -------------------------------
 In this document all functions will be listed and explained if necessary.
 Note that this is a documentations, not a tutorial! To learn Lua, concern the LuaManual.pdf or Google.
@@ -51,19 +51,30 @@ All vec types are also available with an appended 'f' (e.g. vec3f) to make them 
 
 ### API LAYOUT
 
-- `Game`
+ - `Game`
     - `.Client`
-        - Tick
-        - IntraGameTick
-        - PredIntraGameTick
-        - PredGameTick
-        - LocalTime
-        - ConnTime
-        - Connect
-        - Disconnect
-        - DummyConnect
-        - 
-        - 
+        - `.Tick`
+        - `.IntraGameTick`
+        - `.PredIntraGameTick`
+        - `.PredGameTick`
+        - `.LocalTime`
+        - `.ConnTime`
+        - `:Connect(<string>Address)`
+        - `:Disconnect()`
+        - `:DummyConnect()`
+        - `:DummyDisconnect()`
+        - `:DummyConnected()`
+        - `:DummyConnecting()`
+        - `:SendInfo(<bool>IsFirstInfo)`
+        - `:RconAuth(<string>Name, <string>Password`)
+        - `:RconAuthed()`
+        - `:RconSend(<string> Command)`
+        - `.FPS`
+        - `.State`
+        - `:DemoStart(string>Filename, <bool>WithTimestamp, <int>RecorderID)`
+        - `:DemoStop(<int>RecorderID)`
+        - `:Quit()`
+
     - `.Chat`
     - `.Console`
     - `.ServerInfo`
@@ -78,12 +89,12 @@ All vec types are also available with an appended 'f' (e.g. vec3f) to make them 
     - `.RenderTools`
     - `.LocalTee`
     - `.LocalCID`
-    - `.Players()`
+    - `.Players(<int>ClientID)`
     - `.Tuning()`
-    - `.CharSnap()`
+    - `.CharSnap(<int>ClientID)`
 
 - `Engine`
-    - `Graphics`
-    - `TextRender`
-    - `Input`
-    - `Curl`
+    - `.Graphics`
+    - `.TextRender`
+    - `.Input`
+    - `.Curl`

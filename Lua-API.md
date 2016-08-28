@@ -1,11 +1,11 @@
-The ATH Lua API (THIS DOC IS VERY INCOMPLETE)
+**The ATH Lua API** _(THIS DOC IS VERY INCOMPLETE)_
 -------------------------------
 In this document all functions will be listed and explained if necessary.
 Note that this is a documentations, not a tutorial! To learn Lua, concern the LuaManual.pdf or Google.
 
 -------------------------------
-
-### Custom Types
+Custom Types
+-------------------------------
 _types implemented by the ATH API specification_
 
 - `vec2` 
@@ -48,9 +48,8 @@ All vec types are also available with an appended 'f' (e.g. vec3f) to make them 
 
 
 -------------------------------
-
-### API LAYOUT
-
+API LAYOUT
+-------------------------------
  - `Game`
     - `.Client`
         - `.Tick`
@@ -98,3 +97,23 @@ All vec types are also available with an appended 'f' (e.g. vec3f) to make them 
     - `.TextRender`
     - `.Input`
     - `.Curl`
+
+-------------------------------
+Libraries
+-------------------------------
+_some stuff that we provide to help you_
+
+To use a library in your script, you must do `Import<libname>`. Following, all libraries are listed by their names.
+
+- general
+    - `<string>_CWD` - The path of the current script (relative)
+    - `<string>_ScriptFileName` - The name of the currrent script, including the extension (".lua" or ".clc")
+- stringutils
+    - `<bool> _StringStartsWith(<string>Str, <string>Find)` - returns true of the given 'Str' starts with 'Find' (case-sensitive; exact matches only)
+    - `<string, string> _StringSplit(<string>Str, <string>Delim)` - searches for the first occurrence of 'Delim' , splits the string into two halves and returns both of them. If 'Delim' cannot be found, it returns 2 empty strings ("")
+    - `<table> _StringUnpackArgs(<string>Str, [<string>Delim=" "])` - splits 'Str' at every 'Delim' and puts the parts into a table that is then being returned. The table is 1-based.
+    - `<string> _StringRTrim(<string>Str)` - strips all trailing whitespaces from 'Str' and returns the result.
+- algorihm
+- twutils
+- logger
+- config

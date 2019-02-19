@@ -1,7 +1,7 @@
 Welcome to the AllTheHaxx wiki!
 -------------------------------------
 
-**GO HERE**: https://allthehaxx.eu/lua_api.html
+**GO HERE**: https://allthehaxx.github.io/newdocs/lua_api.html
 
 By time you'll find all useful information here that will help you to enjoy the client with all it's special features :)
 
